@@ -3,7 +3,7 @@ Mongo is an External service and needs to be Installed, configured, and most imp
 Install with a sudo apt-get install mongodb 
 
 and insert the following 
-"""
+```
 mongo scalastuff-dev
 
 db.eightballreply.insert({ "message" : "Yes" })
@@ -14,4 +14,4 @@ db.eightballreply.insert({ "message" : "Can you repeat the question?" })
 db.eightballreply.insert({ "message" : "Absolutely no!" })
 db.eightballreply.insert({ "message" : "Forget about it!" })
 db.eightballreply.insert({ "message" : "Tomorrow is a good day to die." })
-"""
+```
