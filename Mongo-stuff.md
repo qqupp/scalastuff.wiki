@@ -2,6 +2,8 @@ Mongo is an External service and needs to be Installed, configured, and most imp
 
 Install with a sudo apt-get install mongodb 
 
+version in use is 3.4.7
+
 and insert the following 
 ```
 mongo scalastuff-dev
