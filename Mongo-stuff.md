@@ -1,8 +1,9 @@
 Mongo is an External service and needs to be Installed, configured, and most important needs to be up when you need it otherwise it would not work!
 
-Install with a sudo apt-get install mongodb 
+Install with: `sudo apt-get install mongodb`
+You can also install with docker: `docker run `
 
-version in use is 3.4.7
+Version in use is `3.4.7`
 
 and insert the following 
 ```js
