@@ -3,7 +3,22 @@ Mongo is an External service and needs to be Installed, configured, and most imp
 Install with: `sudo apt-get install mongodb`
 You can also install with docker: `docker run `
 
-Version in use is `3.4.7`
+
+We are using a mongo docker container https://hub.docker.com/_/mongo/
+pull the image with and make sure it's the 3.4.7 version 
+```
+docker pull mongo:3.4.7
+```
+run the container with 
+```
+ docker run --name scalastuff-dev -d mongo
+ docker start <id>
+```
+To get inside
+```
+docker exec -it scalastuff-dev /bin/bash
+```
+
 
 and insert the following 
 ```js
