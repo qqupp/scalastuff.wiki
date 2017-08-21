@@ -14,7 +14,7 @@ docker pull mongo:3.4.7
 
 Then run the image to create the container with
 ```
- docker run --name scalastuff-dev -d mongo
+ docker run --name scalastuff-dev -d mongo:3.4.7
 ```
 
 After it's created, you start the container from then on with
