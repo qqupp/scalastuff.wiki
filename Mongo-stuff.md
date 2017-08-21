@@ -5,7 +5,10 @@ Install with a sudo apt-get install mongodb
 version in use is 3.4.7
 
 and insert the following 
-```
+```js
+// this command is a shortcut for:
+//    $ mongo
+//    > use scalastuff-dev
 mongo scalastuff-dev
 
 db.eightballreply.insert({ "message" : "Yes" })
