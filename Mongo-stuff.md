@@ -1,5 +1,7 @@
 Mongo is an External service and needs to be Installed, configured, and most importantly needs to be up when you need it otherwise the application will not work!
 
+Configure MongoDB to localhost:27017 
+
 Install with: 
 ```
 sudo apt-get install mongodb
