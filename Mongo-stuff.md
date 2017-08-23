@@ -14,9 +14,9 @@ Pull the image and make sure it's the `3.4.7` version:
 docker pull mongo:3.4.7
 ```
 
-Then run the image to create the container with
+Then run the image to create the container and bind 0.0.0.0:27017 to the docker container with
 ```
- docker run --name scalastuff-dev -d mongo:3.4.7
+ docker run --name scalastuff-dev -p 27017:27017 -d mongo:3.4.7
 ```
 
 After it's created, you start the container from then on with
